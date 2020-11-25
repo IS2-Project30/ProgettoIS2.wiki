@@ -11,6 +11,6 @@ La repository è organizzata con i file principali di sistema (.env, .gitignore,
 Il progetto è stato svolto per lo più con sessioni di lavoro di gruppo, con una frequente collaborazione per il completamento dei vari obiettivi delle user stories. In questo modo è stato utilizzato un unico branch (main) dove sono stati eseguiti i vari commit dei componenti del gruppo.
 
 Goal Sprint#1: Implementare le funzioni basilari per il nostro progetto.
-"Sprint #1 Backlog":https://docs.google.com/spreadsheets/d/1Hr52SoC3g-MOIw5-eILx-BfhETQZk1Pvo-PtXaHjqzI/edit#gid=0
-"Template for Testing":https://docs.google.com/spreadsheets/d/1ULK_mOplCScf7QMachRxyg4XK4paEA-BFFks8UCtvbg/edit?usp=sharing
-"Link Burndown chart Sprint#1":https://docs.google.com/spreadsheets/d/1PLg_NeBgIbHy0mAausgVLF_5_L2lBXB7ITnzfVu9MDI/edit#gid=0 
+"Sprint#1 Backlog":https://docs.google.com/spreadsheets/d/1Hr52SoC3g-MOIw5-eILx-BfhETQZk1Pvo-PtXaHjqzI/edit#gid=0
+"Sprint#1 Template for Testing":https://docs.google.com/spreadsheets/d/1ULK_mOplCScf7QMachRxyg4XK4paEA-BFFks8UCtvbg/edit?usp=sharing
+"Sprint#1 Link Burndown chart":https://docs.google.com/spreadsheets/d/1PLg_NeBgIbHy0mAausgVLF_5_L2lBXB7ITnzfVu9MDI/edit#gid=0 
