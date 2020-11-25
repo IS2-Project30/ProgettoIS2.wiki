@@ -9,4 +9,6 @@ Goal Sprint#1: Implementare le funzioni basilari per il nostro progetto.
 "Sprint #1 Backlog":https://docs.google.com/spreadsheets/d/1Hr52SoC3g-MOIw5-eILx-BfhETQZk1Pvo-PtXaHjqzI/edit#gid=0
 Il progetto lo abbiamo svolto per lo più con sessioni di lavoro di gruppo, con una frequente collaborazione per il completamento dei vari obiettivi delle user stories.
 
+"Link repo" : https://github.com/IS2-Project30/ProgettoIS2/
+
 How to demo:  
