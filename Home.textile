@@ -12,5 +12,7 @@ Il progetto è stato svolto per lo più con sessioni di lavoro di gruppo, con un
 
 Goal Sprint#1: Implementare le funzioni basilari per il nostro progetto.
 "Sprint #1 Backlog":https://docs.google.com/spreadsheets/d/1Hr52SoC3g-MOIw5-eILx-BfhETQZk1Pvo-PtXaHjqzI/edit#gid=0
+"Template for Testing":https://docs.google.com/spreadsheets/d/1ULK_mOplCScf7QMachRxyg4XK4paEA-BFFks8UCtvbg/edit?usp=sharing
+
 
 How to demo:  
