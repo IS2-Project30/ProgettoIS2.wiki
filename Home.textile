@@ -12,5 +12,11 @@ Il progetto è stato svolto per lo più con sessioni di lavoro di gruppo, con un
 
 Goal Sprint#1: Implementare le funzioni basilari per il nostro progetto.
 "Sprint#1 Backlog":https://docs.google.com/spreadsheets/d/1Hr52SoC3g-MOIw5-eILx-BfhETQZk1Pvo-PtXaHjqzI/edit#gid=0
-"Sprint#1 Template for Testing":https://docs.google.com/spreadsheets/d/1ULK_mOplCScf7QMachRxyg4XK4paEA-BFFks8UCtvbg/edit?usp=sharing
-"Sprint#1 Link Burndown chart":https://docs.google.com/spreadsheets/d/1PLg_NeBgIbHy0mAausgVLF_5_L2lBXB7ITnzfVu9MDI/edit#gid=0 
+"Sprint#1 Test cases":https://docs.google.com/spreadsheets/d/1ULK_mOplCScf7QMachRxyg4XK4paEA-BFFks8UCtvbg/edit?usp=sharing
+"Sprint#1 Link Burndown chart":https://docs.google.com/spreadsheets/d/1PLg_NeBgIbHy0mAausgVLF_5_L2lBXB7ITnzfVu9MDI/edit#gid=0
+
+Goal Sprint#2: Sviluppare le successive funzioni e il frontend di esse.
+"Sprint#2 Backlog":https://docs.google.com/spreadsheets/d/1AqgaqTERY1_K3zUx_UKZjZGurP00CbW0AS9NO3IjkuY/edit?usp=sharing
+"Sprint#2 Link Burndown chart":https://docs.google.com/spreadsheets/d/1AbQPH-hFa7yaU371RRfB9_ibQEGnrGLPm86pmBv6SHQ/edit?usp=sharing
+"Sprint#2 Test cases":https://docs.google.com/spreadsheets/d/1ULK_mOplCScf7QMachRxyg4XK4paEA-BFFks8UCtvbg/edit?usp=sharing
+
