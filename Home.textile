@@ -7,6 +7,7 @@ Gruppo 30
 "Link repository":https://github.com/IS2-Project30/ProgettoIS2/
 "Link Heroku":https://dashboard.heroku.com/apps/project-group30
 "Heroku app progetto":https://project-group30.herokuapp.com/
+"Apiary":https://app.apiary.io/marcocrespi1/editor
 
 La repository è organizzata con i file principali di sistema (.env, .gitignore, .travis.yml), il file delle api (oas3.yaml), i file di Nodejs (package.json, package-lok.json), README.md e i due file principali dell'applicazione web (index.js che fa avviare l'applicativo, setup.js che popola il database con alcuni utenti e collezioni che abbiamo usato per debug e testing). Inoltre è presente una cartella (./app) dove sono presenti gli altri file dell'applicazione e un'ulteriore cartella con all'interno gli Schema degli oggetti del database.
 Il progetto è stato svolto per lo più con sessioni di lavoro di gruppo, con una frequente collaborazione per il completamento dei vari obiettivi delle user stories. In questo modo è stato utilizzato un unico branch (main) dove sono stati eseguiti i vari commit dei componenti del gruppo.
